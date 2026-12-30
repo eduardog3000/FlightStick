@@ -91,6 +91,14 @@ namespace FlightStick {
 			return value;
 		}
 
+		protected POV Hat {
+			get {
+				var pov = POV.POV_NONE;
+				es.GetPOV(id, ref pov);
+				return pov;
+			}
+		}
+
 		protected static class Axis {
 			public delegate bool AxisFunc(int id, ref int value);
 
@@ -125,6 +133,30 @@ namespace FlightStick {
 				var value = GetAxis(axis);
 				var normal = Normalize(value);
 				Game.SetControlValueNormalized(getToggle() ? trueControl : falseControl, normal);
+			};
+		}
+
+		/**
+		 * <summary>
+		 * Drives two axis controls with the hat, like a gamepad stick pushed fully: left/right goes to
+		 * <paramref name="leftRightControl"/>, up/down to <paramref name="upDownControl"/> (up = negative).
+		 * Nothing is sent while the hat is centered, so the mouse and gamepad keep working.
+		 * </summary>
+		 */
+		protected void MapHat(Control leftRightControl, Control upDownControl, float value = 1) {
+			Tick += (sender, args) => {
+				var hat = Hat;
+				if((hat & POV.POV_EAST) != 0) {
+					Game.SetControlValueNormalized(leftRightControl, value);
+				} else if((hat & POV.POV_WEST) != 0) {
+					Game.SetControlValueNormalized(leftRightControl, -value);
+				}
+
+				if((hat & POV.POV_SOUTH) != 0) {
+					Game.SetControlValueNormalized(upDownControl, value);
+				} else if((hat & POV.POV_NORTH) != 0) {
+					Game.SetControlValueNormalized(upDownControl, -value);
+				}
 			};
 		}
 

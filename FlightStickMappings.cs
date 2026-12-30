@@ -24,6 +24,8 @@ namespace FlightStick {
 			MapAxis(Axis.Y, Control.VehicleFlyPitchUpDown, true);
 			MapAxis(Axis.X, Control.VehicleFlyRollLeftRight);
 			MapAxisToggle(Axis.Slider, Control.VehicleFlyThrottleDown, Control.VehicleFlyThrottleUp, () => brake);
+
+			MapHat(Control.LookLeftRight, Control.LookUpDown);
 		}
 
 		protected override bool Disabled() {
