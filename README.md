@@ -21,8 +21,8 @@ Install ScriptHookV and ScriptHookVDotNet per their instructions. Create a `scri
 * Button 2 (thumb) - switch weapons
 * Button 3 - retract/extend landing gear
 * Button 4 - switch camera
-* Button 5 - previous radio station
-* Button 6 - next radio station
+* Button 5 - next radio station
+* Button 6 - previous radio station
 * Button 7 - cinematic camera
 * Button 8 - leave vehicle
 * Button 11 - *toggle slider between Throttle and Brake
