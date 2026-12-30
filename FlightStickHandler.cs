@@ -128,6 +128,17 @@ namespace FlightStick {
 			};
 		}
 
+		protected void MapAxisSplit(Axis.AxisFunc axis, Control lowControl, Control highControl) {
+			Tick += (sender, args) => {
+				var value = GetAxis(axis);
+				if(value >= 50) {
+					Game.SetControlValueNormalized(highControl, (value - 50) / 50f);
+				} else {
+					Game.SetControlValueNormalized(lowControl, (50 - value) / 50f);
+				}
+			};
+		}
+
 		protected static float Normalize(int i) {
 			return (float) i / 100;
 		}

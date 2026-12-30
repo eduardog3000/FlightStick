@@ -14,7 +14,6 @@ Install ScriptHookV and ScriptHookVDotNet per their instructions. Create a `scri
 * Yaw - joystick Z Axis (twisting the joystick left/right)
 * Pitch - joystick Y Axis (forward/back, flight controls so stick back = plane up)
 * Roll - joystick X Axis (left/right)
-* Throttle/Brake* - slider
 
 
 * Trigger - attack
@@ -25,11 +24,8 @@ Install ScriptHookV and ScriptHookVDotNet per their instructions. Create a `scri
 * Button 6 - next radio station
 * Button 7 - cinematic camera
 * Button 8 - leave vehicle
-* Button 11 - *toggle slider between Throttle and Brake
 
 All other buttons plus hat are unused. Feel free to suggest uses for them. I will make it all configurable if there's demand.
-
-Using the slider for the throttle seemed right, but the solution for the brake is inelegant. I find myself still using A on the keyboard for the brake.
 
 ## Credits
 
