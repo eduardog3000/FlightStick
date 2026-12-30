@@ -25,6 +25,7 @@ Install ScriptHookV and ScriptHookVDotNet per their instructions. Create a `scri
 * Button 6 - next radio station
 * Button 7 - cinematic camera
 * Button 8 - leave vehicle
+* Button 9 - toggle lights
 * Button 11 - *toggle slider between Throttle and Brake
 
 All other buttons plus hat are unused. Feel free to suggest uses for them. I will make it all configurable if there's demand.
