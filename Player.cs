@@ -16,9 +16,9 @@ namespace FlightStick {
 	 * </remarks>
 	 */
 	public static class Player {
-		private static GTA.Player player = Game.Player;
-		private static Ped character = Game.Player.Character;
-		private static TaskInvoker tasks = Game.Player.Character.Task;
+		private static GTA.Player player => Game.Player;
+		private static Ped character => player.Character;
+		private static TaskInvoker tasks => character.Task;
 
 		public static Vehicle CurrentVehicle => character.CurrentVehicle;
 		public static bool IsInFlyingVehicle => character.IsInFlyingVehicle;
