@@ -18,6 +18,7 @@ Install ScriptHookV and ScriptHookVDotNet per their instructions. Create a `scri
 
 
 * Trigger - attack
+* Hat - look around
 * Button 2 (thumb) - switch weapons
 * Button 3 - retract/extend landing gear
 * Button 4 - switch camera
