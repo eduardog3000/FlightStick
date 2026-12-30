@@ -12,8 +12,8 @@ namespace FlightStick {
 			MapButton(Extreme3DProButton.Button3, Control.VehicleFlyUnderCarriage);
 			MapButton(Extreme3DProButton.Button4, Control.NextCamera);
 
-			MapButton(Extreme3DProButton.Button5, Control.VehiclePrevRadio);
-			MapButton(Extreme3DProButton.Button6, Control.VehicleNextRadio);
+			MapButton(Extreme3DProButton.Button5, Control.VehicleNextRadio);
+			MapButton(Extreme3DProButton.Button6, Control.VehiclePrevRadio);
 
 			MapButton(Extreme3DProButton.Button7, Control.VehicleCinCam);
 			MapButton(Extreme3DProButton.Button8, Player.LeaveVehicle);
